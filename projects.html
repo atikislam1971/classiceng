@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proud Projects Gallery | Classic Engineering Ltd</title>
+  <meta name="description" content="Explore Classic Engineering Ltd's landmark power engineering projects across Bangladesh: High-voltage AIS & GIS substations, 200MW power plants, utility solar parks, and SCADA automation.">
+  
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-light">
+
+  <!-- Header -->
+  <div class="rv-header-wrapper">
+    <div class="rv-topbar d-none d-lg-block">
+      <div class="container">
+        <div class="d-flex align-items-center justify-content-between">
+          <div class="d-flex align-items-center gap-4">
+            <div class="rv-topbar-item">
+              <i class="fa-solid fa-phone"></i>
+              <a href="tel:+8801931343055">+880 1931-343055</a> </a>
+            </div>
+            <div class="rv-topbar-item">
+              <i class="fa-solid fa-envelope"></i>
+              <a href="mailto:info@celbn.com">info@celbn.com</a>
+            </div>
+          </div>
+          <div class="d-flex align-items-center gap-3">
+            <div class="rv-social-links">
+              <a href="#" target="_blank" rel="noopener noreferrer" class="rv-social-link"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="#" target="_blank" rel="noopener noreferrer" class="rv-social-link"><i class="fa-brands fa-linkedin-in"></i></a>
+              <a href="#" target="_blank" rel="noopener noreferrer" class="rv-social-link"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+            <a href="contact.html" class="rv-erp-btn"><i class="fa-solid fa-shield-halved"></i> ERP Portal</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <nav class="rv-navbar navbar navbar-expand-lg">
+      <div class="container">
+        <a class="rv-logo-brand" href="index.html">
+          <img src="assets/images/logo.png" alt="Classic Engineering Ltd - celbn.com" class="rv-navbar-logo">
+        </a>
+
+        <div class="collapse navbar-collapse d-none d-lg-flex justify-content-end" id="rvNavbarNav">
+          <ul class="navbar-nav align-items-center gap-1 me-4">
+            <li class="nav-item"><a class="nav-link rv-nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link rv-nav-link" href="about.html">About Us</a></li>
+            <li class="nav-item"><a class="nav-link rv-nav-link" href="solutions.html">Solutions</a></li>
+            <li class="nav-item"><a class="nav-link rv-nav-link" href="solutions.html#products">Products</a></li>
+            <li class="nav-item"><a class="nav-link rv-nav-link active" href="projects.html">Projects</a></li>
+            <li class="nav-item"><a class="nav-link rv-nav-link" href="contact.html">Career</a></li>
+            <li class="nav-item"><a class="nav-link rv-nav-link" href="contact.html">Contact Us</a></li>
+          </ul>
+
+          <a href="contact.html" class="rv-btn rv-btn-burgundy">
+            <span>Get In Touch</span>
+            <span class="btn-icon"><i class="fa-solid fa-arrow-right"></i></span>
+          </a>
+        </div>
+
+        <button class="rv-hamburger d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#rvMobileMenu" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </div>
+
+  <!-- Mobile Offcanvas -->
+  <div class="offcanvas offcanvas-end rv-offcanvas" tabindex="-1" id="rvMobileMenu">
+    <div class="offcanvas-header">
+      <a class="rv-logo-brand" href="index.html">
+          <img src="assets/images/logo.png" alt="Classic Engineering Ltd - celbn.com" class="rv-navbar-logo">
+        </a>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+    </div>
+    <div class="offcanvas-body">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About Company</a></li>
+        <li class="nav-item"><a class="nav-link" href="solutions.html">Solutions</a></li>
+        <li class="nav-item"><a class="nav-link active" href="projects.html">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Inner Hero -->
+  <section class="rv-inner-hero">
+    <div class="container">
+      <ul class="rv-breadcrumb mb-3">
+        <li><a href="index.html">Home</a></li>
+        <li><i class="fa-solid fa-chevron-right" style="font-size: 10px;"></i></li>
+        <li class="active">Projects</li>
+      </ul>
+      <h1 class="rv-inner-hero-title">Proud Projects Gallery</h1>
+      <p class="text-white-50 lead max-w-700">Delivering turnkey reliability for national transmission networks, private IPP power plants, and Bangladesh's leading industrial conglomerates.</p>
+    </div>
+  </section>
+
+  <!-- Filter & Project Grid Section -->
+  <section class="rv-section">
+    <div class="container">
+
+      <!-- Stats Bar -->
+      <div class="row g-3 mb-5">
+        <div class="col-md-3 col-6">
+          <div class="p-3 bg-white border rounded-3 text-center shadow-sm">
+            <h3 class="fw-bold text-danger mb-0">150+</h3>
+            <span class="text-muted small">Projects Delivered</span>
+          </div>
+        </div>
+        <div class="col-md-3 col-6">
+          <div class="p-3 bg-white border rounded-3 text-center shadow-sm">
+            <h3 class="fw-bold text-danger mb-0">3,500+</h3>
+            <span class="text-muted small">MVA Grid Installed</span>
+          </div>
+        </div>
+        <div class="col-md-3 col-6">
+          <div class="p-3 bg-white border rounded-3 text-center shadow-sm">
+            <h3 class="fw-bold text-danger mb-0">400 kV</h3>
+            <span class="text-muted small">Testing Capability</span>
+          </div>
+        </div>
+        <div class="col-md-3 col-6">
+          <div class="p-3 bg-white border rounded-3 text-center shadow-sm">
+            <h3 class="fw-bold text-danger mb-0">100%</h3>
+            <span class="text-muted small">Safety Compliance</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Filter Controls -->
+      <div class="rv-filter-nav mb-5">
+        <button class="rv-filter-btn active" data-filter="all">All Projects</button>
+        <button class="rv-filter-btn" data-filter="substation">Substations</button>
+        <button class="rv-filter-btn" data-filter="powerplant">Power Plants</button>
+        <button class="rv-filter-btn" data-filter="solar">Solar Parks</button>
+        <button class="rv-filter-btn" data-filter="automation">Industrial SCADA</button>
+      </div>
+
+      <!-- Cards Grid -->
+      <div class="row g-4">
+        <!-- Project 1 -->
+        <div class="col-lg-4 col-md-6 rv-project-item" data-category="powerplant">
+          <div class="rv-project-card">
+            <div class="rv-project-thumb">
+              <img src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=700&q=80" alt="Desh Energy Chandpur">
+              <span class="rv-project-badge">Private Project</span>
+            </div>
+            <div class="rv-project-body">
+              <h4>Desh Energy, Chandpur</h4>
+              <div class="rv-project-sub">EBoP 200MW HFO Power Plant</div>
+              <p class="rv-project-desc">Complete Electrical Balance of Plant (EBoP) execution with 132kV Gas Insulated Switchgear (GIS) substation integration.</p>
+              <div class="mt-auto pt-3 border-top border-secondary border-opacity-25 d-flex justify-content-between align-items-center">
+                <span class="small text-white-50"><i class="fa-solid fa-location-dot me-1 text-danger"></i> Chandpur, BD</span>
+                <span class="small text-white-50"><i class="fa-solid fa-bolt me-1 text-warning"></i> 200 MW</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="col-lg-4 col-md-6 rv-project-item" data-category="substation">
+          <div class="rv-project-card">
+            <div class="rv-project-thumb">
+              <img src="https://images.unsplash.com/photo-1541888946425-d0fbb186c5f7?auto=format&fit=crop&w=700&q=80" alt="Payra Substation Project">
+              <span class="rv-project-badge govt">Govt. Project</span>
+            </div>
+            <div class="rv-project-body">
+              <h4>Payra Substation Project</h4>
+              <div class="rv-project-sub">PGCB 250/350 MVA Grid Substation</div>
+              <p class="rv-project-desc">High-voltage transmission substation testing, structural engineering, commissioning, and protective relay configuration for PGCB.</p>
+              <div class="mt-auto pt-3 border-top border-secondary border-opacity-25 d-flex justify-content-between align-items-center">
+                <span class="small text-white-50"><i class="fa-solid fa-location-dot me-1 text-danger"></i> Payra, Patuakhali</span>
+                <span class="small text-white-50"><i class="fa-solid fa-bolt me-1 text-warning"></i> 350 MVA</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="col-lg-4 col-md-6 rv-project-item" data-category="solar">
+          <div class="rv-project-card">
+            <div class="rv-project-thumb">
+              <img src="https://images.unsplash.com/photo-1509391365360-2e959784a276?auto=format&fit=crop&w=700&q=80" alt="Sarishabari Solar Power Plant">
+              <span class="rv-project-badge">Private Project</span>
+            </div>
+            <div class="rv-project-body">
+              <h4>Sarishabari Solar Power Plant</h4>
+              <div class="rv-project-sub">3 MW Utility Solar Park</div>
+              <p class="rv-project-desc">Turnkey 3 MW grid-tied photovoltaic solar installation including 33kV evacuation substation and transmission line in Sarishabari.</p>
+              <div class="mt-auto pt-3 border-top border-secondary border-opacity-25 d-flex justify-content-between align-items-center">
+                <span class="small text-white-50"><i class="fa-solid fa-location-dot me-1 text-danger"></i> Jamalpur, BD</span>
+                <span class="small text-white-50"><i class="fa-solid fa-sun me-1 text-warning"></i> 3 MWp</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="col-lg-4 col-md-6 rv-project-item" data-category="substation">
+          <div class="rv-project-card">
+            <div class="rv-project-thumb">
+              <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=700&q=80" alt="Char Fasson GIS Substation">
+              <span class="rv-project-badge govt">Govt. Project</span>
+            </div>
+            <div class="rv-project-body">
+              <h4>Char Fasson GIS Substation</h4>
+              <div class="rv-project-sub">132/33kV GIS Transmission Substation</div>
+              <p class="rv-project-desc">Turnkey design, civil development, equipment procurement, and commissioning of modern gas-insulated substation for national grid.</p>
+              <div class="mt-auto pt-3 border-top border-secondary border-opacity-25 d-flex justify-content-between align-items-center">
+                <span class="small text-white-50"><i class="fa-solid fa-location-dot me-1 text-danger"></i> Bhola, BD</span>
+                <span class="small text-white-50"><i class="fa-solid fa-bolt me-1 text-warning"></i> 132/33 kV</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 5 -->
+        <div class="col-lg-4 col-md-6 rv-project-item" data-category="automation">
+          <div class="rv-project-card">
+            <div class="rv-project-thumb">
+              <img src="https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=700&q=80" alt="BSRM Industrial Automation">
+              <span class="rv-project-badge">Private Project</span>
+            </div>
+            <div class="rv-project-body">
+              <h4>BSRM Industrial Automation</h4>
+              <div class="rv-project-sub">SCADA & Heavy Power Desks</div>
+              <p class="rv-project-desc">Integrated supervisory control and data acquisition for high-temperature smelting furnaces and automated synchronizing panels.</p>
+              <div class="mt-auto pt-3 border-top border-secondary border-opacity-25 d-flex justify-content-between align-items-center">
+                <span class="small text-white-50"><i class="fa-solid fa-location-dot me-1 text-danger"></i> Chattogram, BD</span>
+                <span class="small text-white-50"><i class="fa-solid fa-microchip me-1 text-warning"></i> SCADA PLC</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 6 -->
+        <div class="col-lg-4 col-md-6 rv-project-item" data-category="substation">
+          <div class="rv-project-card">
+            <div class="rv-project-thumb">
+              <img src="https://images.unsplash.com/photo-1504917599217-d4dc5ebe6122?auto=format&fit=crop&w=700&q=80" alt="Meghnaghat 230kV GIS Substation">
+              <span class="rv-project-badge govt">Govt. Project</span>
+            </div>
+            <div class="rv-project-body">
+              <h4>Meghnaghat 230kV GIS Substation</h4>
+              <div class="rv-project-sub">National Transmission Hub</div>
+              <p class="rv-project-desc">Joint venture execution for high-capacity power evacuation with ultra-reliable protection and computerized SCADA operations.</p>
+              <div class="mt-auto pt-3 border-top border-secondary border-opacity-25 d-flex justify-content-between align-items-center">
+                <span class="small text-white-50"><i class="fa-solid fa-location-dot me-1 text-danger"></i> Narayanganj, BD</span>
+                <span class="small text-white-50"><i class="fa-solid fa-bolt me-1 text-warning"></i> 230 kV</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 7 -->
+        <div class="col-lg-4 col-md-6 rv-project-item" data-category="substation">
+          <div class="rv-project-card">
+            <div class="rv-project-thumb">
+              <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=700&q=80" alt="Walton Hi-Tech Substation">
+              <span class="rv-project-badge">Private Project</span>
+            </div>
+            <div class="rv-project-body">
+              <h4>Walton Hi-Tech Park Substation</h4>
+              <div class="rv-project-sub">33/11kV Captive Substation</div>
+              <p class="rv-project-desc">Supply and installation of 20 MVA power transformers, 33kV vacuum circuit breakers, and automatic plant distribution boards.</p>
+              <div class="mt-auto pt-3 border-top border-secondary border-opacity-25 d-flex justify-content-between align-items-center">
+                <span class="small text-white-50"><i class="fa-solid fa-location-dot me-1 text-danger"></i> Gazipur, BD</span>
+                <span class="small text-white-50"><i class="fa-solid fa-bolt me-1 text-warning"></i> 33/11 kV</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 8 -->
+        <div class="col-lg-4 col-md-6 rv-project-item" data-category="automation">
+          <div class="rv-project-card">
+            <div class="rv-project-thumb">
+              <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=700&q=80" alt="Akij Ceramic Plant Automation">
+              <span class="rv-project-badge">Private Project</span>
+            </div>
+            <div class="rv-project-body">
+              <h4>Akij Ceramic Automated Panels</h4>
+              <div class="rv-project-sub">Synchronizing & MCC Boards</div>
+              <p class="rv-project-desc">Complete switchgear assembly and automated load-sharing synchronization panels for heavy continuous ceramic kilns.</p>
+              <div class="mt-auto pt-3 border-top border-secondary border-opacity-25 d-flex justify-content-between align-items-center">
+                <span class="small text-white-50"><i class="fa-solid fa-location-dot me-1 text-danger"></i> Trishal, Mymensingh</span>
+                <span class="small text-white-50"><i class="fa-solid fa-gears me-1 text-warning"></i> MCC Sync</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 9 -->
+        <div class="col-lg-4 col-md-6 rv-project-item" data-category="substation">
+          <div class="rv-project-card">
+            <div class="rv-project-thumb">
+              <img src="https://images.unsplash.com/photo-1541888946425-d0fbb186c5f7?auto=format&fit=crop&w=700&q=80" alt="PGCB 132kV Bay Extension">
+              <span class="rv-project-badge govt">Govt. Project</span>
+            </div>
+            <div class="rv-project-body">
+              <h4>PGCB 132kV Bay Extension</h4>
+              <div class="rv-project-sub">Grid Transmission Extension</div>
+              <p class="rv-project-desc">Supply, civil foundations, gantry erection, testing, and energization of new 132kV transmission bays for regional load growth.</p>
+              <div class="mt-auto pt-3 border-top border-secondary border-opacity-25 d-flex justify-content-between align-items-center">
+                <span class="small text-white-50"><i class="fa-solid fa-location-dot me-1 text-danger"></i> Manikganj, BD</span>
+                <span class="small text-white-50"><i class="fa-solid fa-bolt me-1 text-warning"></i> 132 kV Bay</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="rv-section py-0">
+    <div class="container">
+      <div class="rv-cta-box">
+        <div class="row align-items-center">
+          <div class="col-lg-8">
+            <h2 class="rv-cta-title">Do You Have An Upcoming Turnkey Substation or Power Project?</h2>
+            <p class="text-white-50 fs-5 mb-0">Our 300+ in-house engineers are ready to assist with design calculations, single line diagrams (SLD), and equipment supply proposals.</p>
+          </div>
+          <div class="col-lg-4 text-lg-end mt-4 mt-lg-0">
+            <a href="contact.html" class="rv-btn rv-btn-orange">
+              <span>Contact Engineering Team</span>
+              <span class="btn-icon"><i class="fa-solid fa-arrow-right"></i></span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="rv-footer mt-5">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-4 col-md-6">
+          <a class="rv-logo-brand mb-3" href="index.html">
+            <img src="assets/images/logo-white.png" alt="Classic Engineering Ltd - celbn.com" class="rv-footer-logo">
+          </a>
+          <p class="rv-footer-desc">
+            Identifying industry needs. Delivering reliable turnkey power and automation solutions. With 300+ engineers, we are pioneering the electric energy landscape across Bangladesh.
+          </p>
+        </div>
+
+        <div class="col-lg-2 col-md-6 col-6">
+          <h5>ABOUT</h5>
+          <ul class="rv-footer-links">
+            <li><a href="about.html"><i class="fa-solid fa-chevron-right"></i> About Us</a></li>
+            <li><a href="about.html#milestone"><i class="fa-solid fa-chevron-right"></i> Our History</a></li>
+            <li><a href="projects.html"><i class="fa-solid fa-chevron-right"></i> Customers</a></li>
+            <li><a href="about.html#factory"><i class="fa-solid fa-chevron-right"></i> Factory Unit 1</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-6 col-6">
+          <h5>RESOURCES</h5>
+          <ul class="rv-footer-links">
+            <li><a href="solutions.html"><i class="fa-solid fa-chevron-right"></i> All Solutions</a></li>
+            <li><a href="solutions.html#transformers"><i class="fa-solid fa-chevron-right"></i> Transformers</a></li>
+            <li><a href="solutions.html#switchgear"><i class="fa-solid fa-chevron-right"></i> Switchgears</a></li>
+            <li><a href="contact.html"><i class="fa-solid fa-chevron-right"></i> Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <h5>OUR OFFICE</h5>
+          <ul class="rv-contact-info-list">
+            <li>
+              <i class="fa-solid fa-location-dot"></i>
+              <div>Uttara, Dahaka</div>
+            </li>
+            <li>
+              <i class="fa-solid fa-phone"></i>
+              <div><a href="tel:+8801931343055">+880 1931-343055</a></a></div>
+            </li>
+            <li>
+              <i class="fa-solid fa-envelope"></i>
+              <div><a href="mailto:info@celbn.com">info@celbn.com</a></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="rv-copyright-bar">
+      <div class="container text-center">
+        &copy; 2026 <strong>Classic Engineering Ltd</strong>. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <div class="rv-progress-wrap">
+    <svg class="progress-circle svg-content" width="100%" height="100%" viewBox="-1 -1 102 102">
+      <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98"/>
+    </svg>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
